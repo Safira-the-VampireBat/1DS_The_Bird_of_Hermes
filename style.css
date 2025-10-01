@@ -1,11 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Pirata+One&display=swap');
 
-
 :root {
 --black: #000000ff;
 --rich-black: #0c1821ff;
 --oxford-blue: #1b2a41ff;
 --charcoal: #324a5fff;
---titulo: "Pirata One"
---texto: "Pinyon Script"
+--titulo: "Pirata One", sans-serif;
+--texto: "Pinyon Script", sans-serif;
+}
+body{
+    background-color: #000000ff;
+    font-family: var(--texto);
 }
